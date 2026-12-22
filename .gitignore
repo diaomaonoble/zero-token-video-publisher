@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+cookies.json
+storage_state.json
+*.png
+*.mp4
+.env

@@ -1,0 +1,8 @@
+{
+  "video": "./sample_video.mp4",
+  "cover": "./cover_4x3_1440x1080.png",
+  "cover_portrait": "./cover_3x4_1080x1440.png",
+  "title": "30字以内抖音主标题",
+  "desc": "完整视频说明与要点总结（<=1000字）",
+  "tags": ["效率工具", "开源", "AI", "教程", "技术分享"]
+}

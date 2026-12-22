@@ -1,0 +1,11 @@
+{
+  "video": "./sample_video.mp4",
+  "cover": "./cover_16x9.png",
+  "title": "示例视频标题（80字以内）",
+  "copyright": 1,
+  "tid": 231,
+  "tags": ["开源工具", "效率", "AI"],
+  "desc": "视频简介正文，可附项目地址与章节时间轴。",
+  "no_reprint": 1,
+  "pinned_comment": "可选：过审后自动发布并置顶的评论（<=950字）"
+}
