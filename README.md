@@ -1,5 +1,17 @@
 # Zero-Token Video Publisher (Bilibili & Douyin)
 
+<!-- DIRECT_DOWNLOAD_START -->
+## 📦 官方免 Git 直链下载（国内朋友可直接下载压缩包，带防篡改 SHA-256 校验）
+
+- **Release 发布页**：https://github.com/diaomaonoble/zero-token-video-publisher/releases/tag/v1.0.0
+- **压缩包直链（39 KB）**：https://github.com/diaomaonoble/zero-token-video-publisher/releases/download/v1.0.0/Zero-Token-Video-Publisher-v1.0.0.zip
+- **校验文件直链**：https://github.com/diaomaonoble/zero-token-video-publisher/releases/download/v1.0.0/CHECKSUMS.sha256
+- **整包 SHA-256**：`E1436655B8356BF64FCB7B59D164BA1BD85DE45ECBA8804F923AAA98A87397D5`
+
+> **免折腾提示**：不需要会用 `git`！直接点上方压缩包直链下载（若网络访问 GitHub 较慢，可开代理或用常用下载器拉取），**落盘后先核对 SHA-256 严格等于 `E1436655B8356BF64FCB7B59D164BA1BD85DE45ECBA8804F923AAA98A87397D5`** 再解压；然后把整个解压目录交给你的本机 AI（Claude Code / Antigravity / Cursor / Codex / Hermes / Trae）并复制下方提示词即可全自动跑通！
+<!-- DIRECT_DOWNLOAD_END -->
+
+
 > **Publish to Bilibili & Douyin at 0 LLM Token cost — no fragile browser clicking, no vision-model bill, no proxy risk-control bans.**  
 > **彻底告别拿 AI 点网页发视频烧 Token！B站 + 抖音原生零 Token 批量发片神器：内建大陆直连免疫代理风控、3:4/4:3 双封面自动避坑、无损换源、过审自动置顶评论。**
 
