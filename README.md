@@ -60,5 +60,10 @@ python douyin/douyin_publish.py --job examples/douyin_job.example.json --dry-run
 - Human login / QR scanning / CAPTCHA is always completed directly by the account owner.
 - Use responsibly on your own creator accounts in compliance with platform rules.
 
+## ⭐ 支持与交流
+
+如果这个工具帮你省下了时间，欢迎顺手点一下右上角的 **⭐ Star** 收藏防走丢，也让更多有需要的朋友看到！  
+遇到问题或有改进想法，欢迎直接提 [Issue](https://github.com/diaomaonoble/zero-token-video-publisher/issues) 或 PR。
+
 ## License
 MIT

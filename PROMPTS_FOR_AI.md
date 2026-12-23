@@ -60,3 +60,7 @@
 2. 执行 `python bilibili/bili_swap_source.py --bvid <BV号> --video "<新视频路径>"`，保留原有标题、封面、简介、标签与评论数据。
 3. 完成后回读接口返回状态并汇报结果。
 ```
+
+---
+
+> ⭐ **跑通后觉得好用？** 欢迎顺手给仓库 [diaomaonoble/zero-token-video-publisher](https://github.com/diaomaonoble/zero-token-video-publisher) 点个右上角 **Star** 收藏防走丢，后续发新版也能第一时间找到！
